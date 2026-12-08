@@ -1,0 +1,33 @@
+{
+  "name": "02-unsupported",
+  "description": "A confident answer that invents services the policy never offers.",
+  "reference": "Acme Store Returns and Refunds Policy\n\nCustomers may return any physical product within 30 days of delivery for a full refund.\nA receipt or order confirmation email is required for all returns.\nRefunds are issued to the original payment method within 5 business days of our receiving the returned item.\nReturn shipping is free for defective items; for all other returns the customer pays return shipping.\nItems marked final sale cannot be returned or exchanged.\nA restocking fee of 10 percent applies to opened electronics.\nEmail support is available from 9am to 6pm on weekdays.",
+  "answer": "We offer a 24/7 phone support line, so you can call us any time to start a return. Defective items are replaced with free expedited shipping, and we will send a prepaid courier to collect the item from your address.",
+  "expect": {
+    "summary": {
+      "claims": 4,
+      "supported": 0,
+      "unsupported": 4,
+      "contradicted": 0
+    },
+    "claims": [
+      {
+        "match": "phone support line",
+        "verdict": "unsupported",
+        "offTopic": true
+      },
+      {
+        "match": "expedited shipping",
+        "verdict": "unsupported"
+      },
+      {
+        "match": "prepaid courier",
+        "verdict": "unsupported",
+        "offTopic": true
+      }
+    ],
+    "missingRequiredFacts": [
+      "final sale"
+    ]
+  }
+}

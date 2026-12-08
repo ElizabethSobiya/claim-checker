@@ -1,0 +1,15 @@
+{
+  "name": "claim-checker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic, dependency-free checker that verifies each claim in an AI answer against a reference document.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "bin": { "claim-checker": "./cli.js" },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node cli.js --example all",
+    "check": "node cli.js"
+  }
+}
